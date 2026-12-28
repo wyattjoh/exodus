@@ -80,8 +80,8 @@ the plan before approving either one.
 1. Authenticate Alchemy to the target Cloudflare account with a narrowly scoped everyday profile.
 2. Run `bun run bootstrap:cloudflare` once to create the remote state store used by
    `Cloudflare.state()`. Do not run it from CI.
-3. Create a separate elevated profile with
-   `npm_execpath= npm_config_user_agent= ./node_modules/.bin/alchemy login --profile admin`. This
+3. Create a separate elevated profile with `./node_modules/.bin/alchemy profile create admin`, then
+   connect Cloudflare to it with `./node_modules/.bin/alchemy profile edit --profile admin`. This
    credential needs Cloudflare API-token write access and must remain on the developer machine.
 4. From the main checkout—not a worktree—run `bun run bootstrap:ci`. The local
    [`alchemy.ci.ts`](alchemy.ci.ts) stack mints a stage-derived deployment token limited to Worker

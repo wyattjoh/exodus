@@ -18,7 +18,7 @@
     "deploy": "npm_execpath= npm_config_user_agent= alchemy deploy --stage prod",
     "deploy:ci": "npm_execpath= npm_config_user_agent= alchemy deploy --stage prod --yes",
     "destroy": "npm_execpath= npm_config_user_agent= alchemy destroy --stage prod",
-    "bootstrap:cloudflare": "npm_execpath= npm_config_user_agent= alchemy cloudflare bootstrap",
+    "bootstrap:cloudflare": "npm_execpath= npm_config_user_agent= alchemy provider cloudflare bootstrap",
     "bootstrap:ci": "npm_execpath= npm_config_user_agent= alchemy deploy alchemy.ci.ts --stage prod --profile admin --yes",
     "browser:dev": "vite --host 127.0.0.1",
     "browser:build": "bun run build",
@@ -34,33 +34,27 @@
     "check": "bun run format:check && bun run lint && bun run typecheck && bun test"
   },
   "dependencies": {
-    "effect": "4.0.0-rc.112",
+    "effect": "4.2.2",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
   "devDependencies": {
+    "@alchemy.run/cloudflare": "2.0.0-beta.88",
     "@biomejs/biome": "^1.9.4",
-    "@effect/platform-bun": "4.0.0-rc.112",
-    "@effect/platform-node": "4.0.0-rc.112",
+    "@effect/platform-bun": "4.2.2",
+    "@effect/platform-node": "4.2.2",
     "@playwright/test": "^1.63.0",
     "@types/bun": "latest",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
-    "alchemy": "2.0.0-beta.77",
+    "alchemy": "2.0.0-beta.88",
     "typescript": "^5.7.2",
     "vite": "8.1.7"
   },
   "resolutions": {
-    "effect": "4.0.0-rc.112",
-    "@effect/platform-node-shared": "4.0.0-rc.112",
-    "@effect/platform-node": "4.0.0-rc.112",
-    "@effect/platform-bun": "4.0.0-rc.112",
-    "@effect/sql-d1": "4.0.0-rc.112",
-    "@effect/sql-sqlite-do": "4.0.0-rc.112",
-    "@effect/vitest": "4.0.0-rc.112",
-    "@hono/node-server": "1.19.20",
-    "hono": "4.13.28",
-    "lodash": "4.18.1",
-    "valibot": "1.4.2"
+    "effect": "4.2.2",
+    "@effect/platform-node-shared": "4.2.2",
+    "@effect/platform-node": "4.2.2",
+    "@effect/platform-bun": "4.2.2"
   }
 }

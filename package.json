@@ -48,7 +48,7 @@
     "@types/react-dom": "19.3.0",
     "alchemy": "2.0.0-beta.77",
     "typescript": "^5.7.2",
-    "vite": "8.0.7"
+    "vite": "8.1.7"
   },
   "resolutions": {
     "effect": "4.0.0-rc.112",
@@ -57,6 +57,10 @@
     "@effect/platform-bun": "4.0.0-rc.112",
     "@effect/sql-d1": "4.0.0-rc.112",
     "@effect/sql-sqlite-do": "4.0.0-rc.112",
-    "@effect/vitest": "4.0.0-rc.112"
+    "@effect/vitest": "4.0.0-rc.112",
+    "@hono/node-server": "1.19.20",
+    "hono": "4.13.28",
+    "lodash": "4.18.1",
+    "valibot": "1.4.2"
   }
 }
